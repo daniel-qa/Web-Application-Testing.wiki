@@ -8,9 +8,9 @@ cy.get('.hidden').click({ force: true })
 我們在版本 3.3.2 中修復了該行為，以便您現在可以調用.focus()以前不可點擊的元素以便在其中輸入，並且正確地不允許點擊輸入。
 
 你可以試試測試代碼：
-
+```
 cy.get('.mapping-name-editor > input').focus().type('{selectall}ItemName{enter}');
-
+```
 話雖如此，{force: true}我相信該選項應該有效。
 
 
