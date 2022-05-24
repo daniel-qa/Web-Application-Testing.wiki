@@ -10,6 +10,7 @@ cy.get('.hidden').click({ force: true })
 你可以試試測試代碼：
 
 cy.get('.mapping-name-editor > input').focus().type('{selectall}ItemName{enter}');
+
 話雖如此，{force: true}我相信該選項應該有效。
 
 
