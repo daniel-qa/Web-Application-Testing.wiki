@@ -9,3 +9,6 @@
 type name=file1 C:\Mypathtothefile
 
 
+![](https://github.com/daniel-qa/Web-Application-Testing/blob/master/Katalon%20Recorder/pic/Katalon%20Recorder%20%E4%B8%8A%E5%82%B3%E6%AA%94%E6%A1%88%E8%A8%AD%E5%AE%9A.png?raw=true)
+
+
