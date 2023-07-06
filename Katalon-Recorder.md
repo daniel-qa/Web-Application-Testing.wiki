@@ -9,8 +9,11 @@ runScript | var newWindow = window.open("https://www.example.com");
 Command: runScript
 Target: return document.getElementById("inputField").value = "Hello, World!";
 ```
-
-
+* 点击元素：
+```
+Command: runScript
+Target: return document.getElementById("button").click();
+```
 ## 上傳檔案設定
 
 * 解決問題的方法：
