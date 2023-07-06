@@ -14,6 +14,13 @@ Target: return document.getElementById("inputField").value = "Hello, World!";
 Command: runScript
 Target: return document.getElementById("button").click();
 ```
+* 隐藏元素
+``` 
+Command: runScript
+Target: var elements = document.getElementsByClassName("my-class"); for(var i=0; i<elements.length; i++) { elements[i].style.display = "none"; }
+```
+
+
 ## 上傳檔案設定
 
 * 解決問題的方法：
