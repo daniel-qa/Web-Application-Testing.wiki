@@ -1,6 +1,6 @@
 ### runScript 使用 css selector
 
-* querySelector
+* **querySelector**
 ```
 Command: runScript
 Target: return document.querySelector("<CSS 选择器>");
