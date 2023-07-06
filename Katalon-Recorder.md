@@ -1,4 +1,4 @@
-## Switch Windows
+## Switch Windows [#](https://www.w3schools.com/jsref/obj_window.asp)
 
 * 開新視窗
 ```
