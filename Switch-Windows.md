@@ -1,3 +1,11 @@
+### 切換到瀏覽器的原生分頁
+
+```
+Command: selectWindow
+Target: win_ser_local
+```
+，win_ser_local 是一個特殊的目標，它代表最後打開的瀏覽器窗口或分頁。使用 selectWindow 命令和 win_ser_local 目標，你可以將焦點切換到最後打開的瀏覽器原生分頁。
+
 ### Switch To Frame
 
 要在 Katalon Recorder 中切换到 iframe（内嵌框架），你可以使用 selectFrame 命令。该命令允许你将操作的上下文切换到指定的 iframe 中。
