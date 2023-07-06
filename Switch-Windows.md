@@ -4,7 +4,8 @@
 Command: selectWindow
 Target: win_ser_local
 ```
-，win_ser_local 是一個特殊的目標，它代表最後打開的瀏覽器窗口或分頁。使用 selectWindow 命令和 win_ser_local 目標，你可以將焦點切換到最後打開的瀏覽器原生分頁。
+**win_ser_local** 是一個特殊的目標，**它代表最後打開的瀏覽器窗口或分頁**。
+使用 selectWindow 命令和 win_ser_local 目標，你可以**將焦點切換到最後打開的瀏覽器原生分頁**。
 
 ### Switch To Frame
 
