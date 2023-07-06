@@ -1,3 +1,11 @@
+## Switch Windows
+
+* 開新視窗
+```
+runScript | var newWindow = window.open("https://www.example.com");
+```
+
+
 
 ## 上傳檔案設定
 
