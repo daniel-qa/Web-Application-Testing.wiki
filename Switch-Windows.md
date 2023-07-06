@@ -1,4 +1,35 @@
-## Switch Windows [#](https://www.w3schools.com/jsref/obj_window.asp)
+### Switch To Frame
+
+要在 Katalon Recorder 中切换到 iframe（内嵌框架），你可以使用 selectFrame 命令。该命令允许你将操作的上下文切换到指定的 iframe 中。
+
+以下是在 Katalon Recorder 中使用 selectFrame 命令的示例：
+
+设置 "Command" 字段为 selectFrame。
+
+设置 "Target" 字段为 iframe 的标识符。可以使用 iframe 的索引、name 属性或 id 属性作为标识符。
+
+* 示例 1：使用索引切换到第一个 iframe
+
+```
+Command: selectFrame
+Target: index=0
+```
+
+* 示例 2：使用 name 属性切换到具有 name 属性为 "my-iframe" 的 iframe
+
+```
+Command: selectFrame
+Target: name=my-iframe
+```
+
+* 示例 3：使用 id 属性切换到具有 id 属性为 "iframe1" 的 iframe
+
+```
+Command: selectFrame
+Target: id=iframe1
+```
+
+### Switch Windows [#](https://www.w3schools.com/jsref/obj_window.asp)
 
 * 開新視窗
 ```
