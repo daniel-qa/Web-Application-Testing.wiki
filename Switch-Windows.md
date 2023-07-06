@@ -4,6 +4,14 @@
 Command: selectWindow
 Target: win_ser_local
 ```
+```
+selectWindow | win_ser_1 (i.e: child Window)
+selectWindow | win_ser_2 (i.e: second child Window and also for sub-child)
+```
+```
+selectWindow | title ='title of the page'
+```
+
 **win_ser_local** 是一個特殊的目標，**它代表最後打開的瀏覽器窗口或分頁**。
 使用 selectWindow 命令和 win_ser_local 目標，你可以**將焦點切換到最後打開的瀏覽器原生分頁**。
 
