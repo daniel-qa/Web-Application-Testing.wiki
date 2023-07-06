@@ -4,8 +4,7 @@
 ```
 runScript | var newWindow = window.open("https://www.example.com");
 ```
-*
-在输入框中输入文本：
+* 在输入框中输入文本：
 ```
 Command: runScript
 Target: return document.getElementById("inputField").value = "Hello, World!";
