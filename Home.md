@@ -1,5 +1,3 @@
-Welcome to the Web-Application-Testing wiki!
-
 ### [Katalon Recorder](https://github.com/daniel-qa/Web-Application-Testing/wiki/Katalon-Recorder)
   
   > - [runScript 使用 css selector](https://github.com/daniel-qa/Web-Application-Testing/wiki/runScript-%E4%BD%BF%E7%94%A8-css-selector)
