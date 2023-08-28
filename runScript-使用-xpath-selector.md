@@ -8,7 +8,7 @@ document.evaluate(" //a[ contains(@src, 'someURL') ] ", document.body, null, 9, 
 
 第一個參數：XPath 查詢 "//span[text()='2022年上學期']"，它指定了要查找的元素，這裡是包含特定文字的 <span> 元素。
 
-第二個參數：document.body，它是查詢的上下文範圍，表示從整個文檔的 <body> 元素開始進行查詢。
+第二個參數：document.body，它是查詢的上下文範圍，表示從整個文檔的 < body > 元素開始進行查詢。
 
 第三個參數：null，這是一個在命名空間解析中使用的物件，這裡沒有使用。
 
@@ -20,9 +20,7 @@ document.evaluate(" //a[ contains(@src, 'someURL') ] ", document.body, null, 9, 
 
 
 
-
-
-可以使用 or 和 and 運算符，如下所示：
+* 可以使用 or 和 and 運算符，如下所示：
 
 ```
 document.evaluate(" //*[ contains(@id, 'someID') or contains(@name, 'someName') ] "
