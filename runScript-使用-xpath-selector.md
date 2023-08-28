@@ -16,7 +16,7 @@ document.evaluate(" //a[ contains(@src, 'someURL') ] ", document.body, null, 9, 
 
 第五個參數：null，這個參數是一個回呼函數，用於自定義處理查詢結果，這裡沒有使用。
 
-接著，使用 .singleNodeValue 屬性獲取符合條件的第一個節點，並對該節點使用 .click() 方法，從而觸發點擊操作。
+接著，使用 **.singleNodeValue 屬性獲取符合條件的第一個節點**，**並對該節點使用 .click() 方法**，從而觸發點擊操作。
 
 
 
