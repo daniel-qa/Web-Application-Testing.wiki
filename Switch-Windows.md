@@ -47,6 +47,17 @@ Target: id=iframe1
 ```
 
 ### Switch Windows [#](https://www.w3schools.com/jsref/obj_window.asp)
+```
+在 Katalon Recorder 中，要使用 selectWindow 命令来切换到不同的窗口或标签页。要查看当前窗口的值，你可以通过以下步骤进行操作：
+
+打开 Katalon Recorder 插件，并录制或播放你的测试用例。
+
+在录制或播放过程中，当你需要切换到另一个窗口或标签页时，暂停录制或播放。
+
+在 Katalon Recorder 工具栏上，你会看到一个“Target”文本框，其中显示了当前被选中的窗口或标签页的标识符。这通常是一个窗口或标签的名称或标题。
+
+复制或记下这个标识符，你可以在后续的测试步骤中使用它作为 selectWindow 命令的参数。
+```
 
 * 開新視窗
 ```
