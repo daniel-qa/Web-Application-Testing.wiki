@@ -13,3 +13,9 @@ Value: element
 ```
 return document.querySelector(".ivu-icon-plus").click();
 ```
+
+* 使用 querySelector，輸入文字
+
+```
+"var element = document.querySelector('.ivu-input.ivu-input-default.ivu-input-with-suffix'); element.value='testman214';"
+```
