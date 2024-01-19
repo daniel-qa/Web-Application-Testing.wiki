@@ -9,6 +9,6 @@ sendKeys | locator | ${KEY_ENTER}
 * run script type text
 
 ```
-runScript | var element = document.querySelector('#teachermgmt .ivu-input.ivu-input-default.ivu-input-with-suffix'); element.value='testman214';| 
+runScript | var element = document.querySelector('.ivu-input.ivu-input-default.ivu-input-with-suffix'); element.value='testman214';| 
 
 ```
