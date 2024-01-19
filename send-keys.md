@@ -10,5 +10,4 @@ sendKeys | locator | ${KEY_ENTER}
 
 ```
 runScript | var element = document.querySelector('.ivu-input.ivu-input-default'); element.value='testman214';| 
-
 ```
